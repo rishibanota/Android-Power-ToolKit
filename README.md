@@ -1,5 +1,7 @@
 # 📱 Android Power ToolKit
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 Android Power ToolKit is a lightweight and privacy-focused utility app that provides essential system insights and diagnostic tools for Android devices — all in one place.
 
 ---
